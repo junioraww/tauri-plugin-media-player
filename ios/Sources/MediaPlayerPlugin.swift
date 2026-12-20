@@ -3,6 +3,7 @@ import Foundation
 import MediaPlayer
 import Tauri
 import UIKit
+import WebKit
 
 private struct LoadAndPlayArgs: Decodable {
   let id: String
